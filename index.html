@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diego Cardozo · Portfolio IT</title>
+<meta name="claude:search" content="Portfolio profesional de un técnico de infraestructura IT y redes. Muestra un mapa interactivo de su homelab, sus herramientas propias con capturas, su experiencia, certificaciones y contacto. Estilo de mapa topográfico, claro y oscuro; parecido a una web personal o un CV online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123441);--land:light-dark(#fbfbf2,#0d1c24);--panel:light-dark(#ffffff,#132a35);--ink:light-dark(#13242e,#e6f1f4);--mute:light-dark(#4b5d66,#9fb6bf);--brown:light-dark(#a8551b,#e0965a);--mag:light-dark(#d6127e,#ff4fae);--line:light-dark(#c9d6cf,#24414e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--land);color:var(--ink);font:16.5px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+a{color:var(--mag)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.lede{color:var(--mute);max-width:62ch;margin:12px 0 32px}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:22px;align-items:center;height:60px;overflow-x:auto;white-space:nowrap}
+nav b{font-weight:800;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a:hover{color:var(--mag)}
+</style>
+<nav><div class="w"><b>Diego Cardozo</b><a href="#homelab">Homelab</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#certificaciones">Certificaciones</a><a href="#contacto">Contacto</a></div></nav>
+
+<style>
+.hero{background:var(--sea);padding:48px 0 56px}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.me{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.me img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--land)}
+.hero h1{font-size:clamp(36px,5vw,52px)}
+.role{font-weight:600;color:var(--brown);margin-top:6px}
+.hero p{max-width:52ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--ink);color:var(--land);font-weight:600;text-decoration:none}
+.btn.o{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.figs div{border-top:3px solid var(--brown);padding-top:8px}
+.figs b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.figs span{font-size:14px;color:var(--mute)}
+.mos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mos img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;display:block;border:2px solid var(--ink);border-radius:8px;background:#0f1720}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="w">
+ <div>
+  <div class="me"><img src="foto.jpg" alt="Foto de Diego Cardozo"><div><h1>Diego Cardozo</h1><div class="role">Infraestructura IT, redes y ciberseguridad</div></div></div>
+  <p>Técnico informático en el sector hotelero, en un entorno multisede con FortiGate, MikroTik y Windows Server. En mi laboratorio propio diseño y monto herramientas de monitorización, automatización y auditoría de seguridad, desarrolladas con apoyo de IA y en uso diario.</p>
+  <div class="btns"><a class="btn" href="https://www.linkedin.com/in/diegocardozo019/">LinkedIn</a><a class="btn o" href="https://networksns.com">networksns.com</a><a class="btn o" href="#proyectos">Ver proyectos</a></div>
+  <div class="figs">
+   <div><b>5</b><span>herramientas propias en producción</span></div>
+   <div><b>3</b><span>nodos Proxmox en el homelab</span></div>
+   <div><b>≈1.500</b><span>clientes AVL gestionados en Uruguay</span></div>
+  </div>
+ </div>
+ <div class="mos"><a href="#proyectos"><img src="ac01_panel.jpg" alt="AuditCore"></a><a href="#proyectos"><img src="sai01_panel.jpg" alt="Monitor SAI"></a><a href="#proyectos"><img src="nm01_resumen.jpg" alt="Network Manager"></a><a href="#proyectos"><img src="cisa01_panel.jpg" alt="Dashboard CISA/CVE"></a></div>
+</div></header>
+
+<style>
+.map{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:0;background:var(--panel);border:2px solid var(--ink);border-radius:10px;overflow:hidden}
+.map svg{width:100%;height:auto;display:block;background:var(--land)}
+.n{cursor:pointer}
+.n rect{fill:var(--panel);stroke:var(--ink);stroke-width:2;rx:8}
+.n text{fill:var(--ink);font:700 15px Overpass,sans-serif}
+.n .s{font-weight:400;font-size:12.5px;fill:var(--mute)}
+.n:hover rect,.n.on rect{stroke:var(--mag);stroke-width:3}
+.n.on text:first-of-type{fill:var(--mag)}
+.l{stroke:var(--brown);stroke-width:2.5;fill:none}
+.l.d{stroke-dasharray:6 6}
+.lt{fill:var(--brown);font:600 12.5px Overpass,sans-serif}
+.leg{padding:22px;border-left:2px solid var(--ink)}
+.leg h3{font-size:22px;color:var(--mag)}
+.leg ul{padding-left:18px;margin:10px 0 0}
+.leg li{margin:4px 0}
+.leg small{display:block;color:var(--mute);margin-top:14px;font-size:13.5px}
+@media(max-width:760px){.map{grid-template-columns:1fr}.leg{border-left:0;border-top:2px solid var(--ink)}}
+</style>
+<section id="homelab"><div class="w">
+ <h2>Mi homelab, por dentro</h2>
+ <p class="lede">Una red que replica un entorno de empresa para probar cambios antes de llevarlos a producción. Pulsa cada equipo para ver qué hace.</p>
+ <div class="map">
+  <svg viewBox="0 0 760 500" role="img" aria-label="Mapa de la red del homelab">
+   <path class="l" d="M380 72 V118"/>
+   <path class="l d" d="M300 145 H210"/><path class="l d" d="M460 145 H550"/>
+   <path class="l" d="M380 172 V238"/>
+   <path class="l" d="M90 240 H670"/>
+   <path class="l" d="M165 240 V292"/><path class="l" d="M380 240 V292"/><path class="l" d="M600 240 V292"/>
+   <path class="l" d="M380 362 V408"/><text class="lt" x="388" y="392">USB · NUT</text>
+   <path class="l d" d="M300 432 H250 V362"/>
+   <path class="l" d="M600 362 V408"/>
+   <text class="lt" x="96" y="232">LAN principal</text>
+   <g class="n" data-k="inet" tabindex="0"><rect x="300" y="22" width="160" height="50"/><text x="380" y="52" text-anchor="middle">Internet</text></g>
+   <g class="n" data-k="forti" tabindex="0"><rect x="300" y="118" width="160" height="54"/><text x="380" y="142" text-anchor="middle">FortiGate 80E</text><text class="s" x="380" y="161" text-anchor="middle">firewall · VPN</text></g>
+   <g class="n" data-k="dns" tabindex="0"><rect x="40" y="118" width="170" height="54"/><text x="125" y="142" text-anchor="middle">DNS filtrado</text><text class="s" x="125" y="161" text-anchor="middle">NextDNS · Mullvad</text></g>
+   <g class="n" data-k="vpn" tabindex="0"><rect x="550" y="118" width="170" height="54"/><text x="635" y="142" text-anchor="middle">Acceso remoto</text><text class="s" x="635" y="161" text-anchor="middle">IPsec IKEv2</text></g>
+   <g class="n" data-k="pve" tabindex="0"><rect x="60" y="292" width="210" height="70"/><text x="165" y="318" text-anchor="middle">Clúster Proxmox</text><text class="s" x="165" y="338" text-anchor="middle">3 nodos · Ceph</text><text class="s" x="165" y="354" text-anchor="middle">VMs y contenedores</text></g>
+   <g class="n" data-k="nas" tabindex="0"><rect x="300" y="292" width="160" height="70"/><text x="380" y="318" text-anchor="middle">NAS Synology</text><text class="s" x="380" y="338" text-anchor="middle">Docker · backups</text><text class="s" x="380" y="354" text-anchor="middle">web SNS</text></g>
+   <g class="n" data-k="mk" tabindex="0"><rect x="520" y="292" width="160" height="70"/><text x="600" y="318" text-anchor="middle">MikroTik</text><text class="s" x="600" y="338" text-anchor="middle">LAN 2 encapsulada</text><text class="s" x="600" y="354" text-anchor="middle">supervisada por Forti</text></g>
+   <g class="n" data-k="sai" tabindex="0"><rect x="300" y="408" width="160" height="54"/><text x="380" y="432" text-anchor="middle">SAI</text><text class="s" x="380" y="451" text-anchor="middle">Monitor SAI</text></g>
+   <g class="n" data-k="proton" tabindex="0"><rect x="520" y="408" width="160" height="54"/><text x="600" y="432" text-anchor="middle">Proton VPN</text><text class="s" x="600" y="451" text-anchor="middle">salida por otros países</text></g>
+   <g class="n" data-k="svc" tabindex="0"><rect x="40" y="408" width="210" height="54"/><text x="145" y="432" text-anchor="middle">Servicios propios</text><text class="s" x="145" y="451" text-anchor="middle">ntfy · Home Assistant · RustDesk</text></g>
+  </svg>
+  <div class="leg" id="leg" aria-live="polite">
+   <h3>FortiGate 80E</h3>
+   <ul><li>Firewall principal y puerta de toda la red.</li><li>VPN IPsec IKEv2 para acceso remoto y túnel site-to-site.</li><li>Local-In Policies por geolocalización y copias automáticas de la configuración al NAS.</li></ul>
+   <small>Pulsa otro equipo del mapa.</small>
+  </div>
+ </div>
+</div></section>
+
+<style>
+#proyectos{background:var(--sea)}
+.proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;padding:36px 0;border-top:2px solid var(--ink)}
+.proj:first-of-type{border-top:0}
+.proj h3{font-size:clamp(24px,3vw,32px)}
+.proj .y{color:var(--brown);font-weight:700;font-size:15px}
+.proj ul{padding-left:18px}
+.proj li{margin:5px 0}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.stack span{background:var(--land);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:13.5px}
+.gal{position:relative}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;border-radius:10px;scrollbar-width:thin}
+.strip figure{flex:0 0 100%;scroll-snap-align:start;margin:0;background:var(--land);border:2px solid var(--ink);border-radius:10px;overflow:hidden}
+.strip img{width:100%;height:340px;object-fit:contain;object-position:top;display:block;background:#0f1720;cursor:zoom-in}
+.strip figcaption{padding:10px 14px;font-size:14.5px}
+.ctl{display:flex;gap:8px;align-items:center;margin-top:10px}
+.ctl button{min-width:44px;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--land);color:var(--ink);font:800 18px Overpass,sans-serif;cursor:pointer}
+.ctl span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.proj{grid-template-columns:1fr}.strip img{height:230px}}
+</style>
+<section id="proyectos"><div class="w">
+ <h2>Herramientas que he construido</h2>
+ <p class="lede">Proyectos propios desarrollados con apoyo de IA, desplegados en mi infraestructura y en uso diario. Las capturas tienen difuminados los datos sensibles.</p>
+ <div id="plist"></div>
+</div></section>
+
+<style>
+.tl{border-left:3px solid var(--brown);margin-left:8px;padding-left:28px}
+.job{position:relative;padding-bottom:40px}
+.job::before{content:"";position:absolute;left:-38px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--mag);border:3px solid var(--land)}
+.job h3{font-size:clamp(22px,2.6vw,28px)}
+.job .at{font-weight:600;color:var(--brown)}
+.job ul{padding-left:18px;max-width:80ch}
+.job li{margin:5px 0}
+.extra{background:var(--panel);border:2px solid var(--ink);border-radius:10px;padding:20px 24px;max-width:80ch}
+.extra h3{font-size:20px;margin-bottom:6px}
+</style>
+<section id="experiencia"><div class="w">
+ <h2>Experiencia</h2>
+ <p class="lede">De la central de alarmas y el rastreo GPS en Uruguay a la infraestructura de una cadena hotelera en España.</p>
+ <div class="tl">
+  <div class="job">
+   <h3>Técnico informático · administración de infraestructura IT y sistemas</h3>
+   <div class="at">PUNT3000 S.L. (Evenia Hotels) · Blanes · feb 2024 – actualidad</div>
+   <ul>
+    <li>Administración de la red multisede con FortiGate: políticas, VPN IPsec IKEv2 para FortiClient, Windows y Android, y túnel site-to-site con un FortiGate 40F.</li>
+    <li>Sustitución de un enlace SonicWall por un túnel IPsec al hub del proveedor.</li>
+    <li>Respuesta a un ataque de fuerza bruta contra la administración del firewall con Local-In Policies por geolocalización.</li>
+    <li>Copias automáticas de la configuración del FortiGate al NAS con avisos por correo (Automation Stitch).</li>
+    <li>Soporte a usuarios y equipos de los hoteles, servidores Windows Server y equipos de red MikroTik.</li>
+   </ul>
+  </div>
+  <div class="job">
+   <h3>Responsable técnico AVL e infraestructura IT</h3>
+   <div class="at">SEGURURUGUAY (SEVP Alarmas) · Marindia, Canelones, Uruguay · 2014 – 2024</div>
+   <ul>
+    <li>Encargado de Segutracking, la división de rastreo GPS/AVL: unos 1.500 clientes, equipos, SIMs y operadoras.</li>
+    <li>Administración de la plataforma Bykom de AVL y de monitoreo de alarmas (CRA), con unos 3.000 abonados.</li>
+    <li>Receptoras y protocolos de comunicación de alarmas, y formación de los técnicos que después asumieron esas tareas.</li>
+    <li>Infraestructura de servidores sobre VMware y servicios alojados en el datacenter de Dedicado, en Montevideo.</li>
+    <li>Gestión de proveedores de internet y de la red de la empresa.</li>
+   </ul>
+  </div>
+ </div>
+ <div class="extra">
+  <h3>Radioenlaces y sistemas satelitales</h3>
+  <p>Radioenlaces punto a punto con MikroTik y Motorola. Televisión por satélite (downlink en banda Ku y C) con administración de CAS, e internet por satélite (uplink y downlink en banda Ku y Ka).</p>
+ </div>
+</div></section>
+
+<style>
+#certificaciones{background:var(--sea)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.cert{background:var(--panel);border:2px solid var(--ink);border-radius:10px;padding:18px}
+.cert b{display:block;font-size:19px;font-weight:800}
+.cert span{display:block;color:var(--mute);font-size:14.5px}
+.cert code{font-size:13.5px;color:var(--brown)}
+.cert.next{border-style:dashed}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:48px}
+.skills h3{font-size:20px;margin-bottom:8px}
+.skills p{margin:0;color:var(--mute)}
+</style>
+<section id="certificaciones"><div class="w">
+ <h2>Certificaciones y competencias</h2>
+ <p class="lede">Lo que tengo acreditado, lo que preparo y con qué trabajo a diario.</p>
+ <div class="certs" id="clist"></div>
+ <div class="skills">
+  <div><h3>Redes y seguridad</h3><p>FortiGate (políticas, VPN IPsec IKEv2, site-to-site, Local-In Policies), MikroTik RouterOS, SD-WAN, DNS filtrado, radioenlaces.</p></div>
+  <div><h3>Sistemas y virtualización</h3><p>Proxmox VE en clúster con Ceph, VMware, Windows Server, Synology DSM, Docker y NUT para SAI.</p></div>
+  <div><h3>Auditoría</h3><p>nmap, nuclei, OpenVAS/Greenbone, sslscan, nikto, OSINT, seguimiento de CVE con NVD, CISA KEV y EPSS.</p></div>
+  <div><h3>Desarrollo con IA</h3><p>Python (FastAPI), PostgreSQL, Kotlin para Android y despliegue con Docker Compose. Todo construido con apoyo de IA.</p></div>
+ </div>
+</div></section>
+
+<style>
+#contacto .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+#contacto dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+#contacto dt{font-weight:800}
+#contacto dd{margin:0}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:14px}
+@media(max-width:760px){#contacto .w{grid-template-columns:1fr}}
+</style>
+<section id="contacto"><div class="w">
+ <div><h2>Hablemos</h2><p class="lede">Busco puestos de administración de sistemas, infraestructura IT o redes en Cataluña o en remoto.</p><div class="btns"><a class="btn" href="https://www.linkedin.com/in/diegocardozo019/">Escribirme por LinkedIn</a></div></div>
+ <dl>
+  <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/diegocardozo019/">linkedin.com/in/diegocardozo019</a></dd>
+  <dt>Web</dt><dd><a href="https://networksns.com">networksns.com</a></dd>
+  <dt>Zona</dt><dd>Blanes, Girona · España</dd>
+  <dt>Idioma</dt><dd>Español nativo</dd>
+ </dl>
+</div></section>
+<footer><div class="w">Diego Cardozo · Portfolio IT · 2026</div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgb(0 0 0/.82)}
+dialog img{max-width:96vw;max-height:86vh;display:block;border-radius:8px}
+dialog p{color:#fff;margin:8px 0 0;font-size:15px}
+dialog button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;border-radius:50%;border:0;font:800 20px Overpass,sans-serif;cursor:pointer}
+</style>
+<dialog id="lb"><button aria-label="Cerrar" id="lbx">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+const P=[
+ {t:'AuditCore',y:'2026',d:'Plataforma de auditoría de ciberseguridad para redes de clientes, con control del alcance autorizado.',
+  b:['Autorización y compromiso de confidencialidad (RGPD) firmados en pantalla antes de escanear.','Reconocimiento pasivo (OSINT): IPs y dominios expuestos, subdominios, BGP/ASN y seguridad del correo (SPF, DKIM, DMARC) con nota A–F.','Escaneo activo con nmap, nuclei, sslscan y nikto, y escaneo profundo con OpenVAS.','Auditoría autenticada por SSH y WinRM para detectar parches pendientes.','Sondas WireGuard para auditar la LAN del cliente sin desplazarse.','Informes PDF con resumen ejecutivo, nivel de riesgo y recomendaciones.'],
+  s:['Python · FastAPI','PostgreSQL','Docker Compose','OpenVAS','WireGuard','Proxmox'],
+  g:[['ac01_panel','Panel de control'],['ac03_reconocimiento','Módulos de reconocimiento pasivo (OSINT)'],['ac07_vulnerabilidades','Vulnerabilidades encontradas por severidad'],['ac13_documento','Documento de autorización generado en PDF']]},
+ {t:'Monitor SAI',y:'2026',d:'Vigila el SAI en tiempo real y, si la batería baja del umbral, apaga toda la infraestructura de forma autónoma y ordenada.',
+  b:['Cada nodo Proxmox apaga sus VMs y contenedores y luego se apaga; el NAS, con el almacenamiento compartido, va al final.','Cada nodo decide solo, sin depender del panel ni de internet.','Avisos por WhatsApp, panel web y app Android propia con alarma a pantalla completa.','Consumo en kWh, historial de cortes, salud de la batería y encendido por Wake-on-LAN.'],
+  s:['Python · FastAPI','Kotlin','NUT','Proxmox VE','Synology DSM','Docker'],
+  g:[['sai01_panel','Batería, autonomía y estado del SAI en tiempo real'],['sai02_equipos','Nodos Proxmox, VMs y contenedores protegidos'],['sai04_energia','Consumo, cortes de luz y salud de la batería']]},
+ {t:'Network Manager',y:'2026',d:'Panel propio de gestión y monitorización de red sobre Ubuntu Server, conectado por API a FortiGate y MikroTik.',
+  b:['Estado de routers y túneles VPN, y consumo por dispositivo en tiempo real.','Conexiones activas con origen, destino y país.','Control del DNS: cambio entre NextDNS, Quad9, Mullvad y DNS4EU, diagnóstico de latencia y detección de DNS no autorizados.','Alertas push por ntfy con MAC, fabricante y nombre del equipo, y documentación técnica en PDF generada automáticamente.'],
+  s:['Python','nginx','PowerDNS','systemd','API FortiGate','API MikroTik'],
+  g:[['nm01_resumen','Resumen general de la red'],['nm04_estado_red','Túneles VPN y consumo por dispositivo'],['nm05_conexiones','Conexiones en tiempo real'],['nm06_servidores_dns','Cambio de servidor DNS']]},
+ {t:'Dashboard CISA/CVE',y:'2025',d:'Centraliza las vulnerabilidades publicadas para decidir qué parchear primero.',
+  b:['Cruza NVD, el catálogo CISA KEV de vulnerabilidades explotadas, la probabilidad EPSS y los avisos de FortiGuard.','Filtros por fabricante (Fortinet, Microsoft, MikroTik, Cisco, VMware, Proxmox), gravedad y periodo.','Explica cada vulnerabilidad en lenguaje claro y avisa de las nuevas desde la última visita.'],
+  s:['Python · FastAPI','Docker'],
+  g:[['cisa01_panel','Vulnerabilidades por fabricante y gravedad'],['cisa02_vulnerabilidades','Listado con KEV, EPSS y CVSS'],['cisa03_detalle','Detalle explicado en lenguaje claro']]},
+ {t:'Servidor RustDesk propio',y:'2026',d:'Escritorio remoto para dar soporte sin depender de servicios de terceros.',
+  b:['Panel web de administración: equipos, usuarios, grupos, sesiones e historial.','Portal de descargas con instaladores preconfigurados para Windows (NSIS), Android, Mac y Linux.','App Android propia que mantiene el acceso remoto en televisores Android TV.'],
+  s:['RustDesk','NSIS','Android'],
+  g:[['rd01_panel','Panel de administración'],['rd02_descargas','Portal de descarga de instaladores']]}
+];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+document.getElementById('plist').innerHTML=P.map((p,i)=>`<article class="proj"><div><div class="y">${p.y}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="stack">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div><div class="gal"><div class="strip" id="s${i}" tabindex="0" aria-label="Capturas de ${esc(p.t)}">${p.g.map(g=>`<figure><img src="${g[0]}.jpg" alt="${esc(g[1])}" loading="lazy"><figcaption>${esc(g[1])}</figcaption></figure>`).join('')}</div><div class="ctl"><button data-s="${i}" data-d="-1" aria-label="Anterior">‹</button><button data-s="${i}" data-d="1" aria-label="Siguiente">›</button><span>${p.g.length} capturas · pulsa para ampliar</span></div></div></article>`).join('');
+const go=(i,d)=>{const s=document.getElementById('s'+i);s.scrollBy({left:d*s.clientWidth,behavior:'smooth'})};
+document.querySelectorAll('.ctl button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.s,+b.dataset.d)));
+document.querySelectorAll('.strip').forEach((s,i)=>s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(i,1);e.preventDefault()}if(e.key==='ArrowLeft'){go(i,-1);e.preventDefault()}}));
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+document.getElementById('plist').addEventListener('click',e=>{const im=e.target.closest('.strip img');if(!im)return;lbi.src=im.src;lbi.alt=im.alt;lbc.textContent=im.alt;try{lb.showModal()}catch(_){}});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+
+const C=[
+ {b:'Fortinet NSE 1',s:'Fortinet · ago 2026 – ago 2028',c:'8135638936DC'},
+ {b:'Fortinet NSE 2',s:'Fortinet · ago 2026 – ago 2028',c:'4870165979DC'},
+ {b:'Fortinet NSE 3',s:'Fortinet · ago 2026 – ago 2028',c:'0051190571DC'},
+ {b:'MikroTik MAE-RAV-ROS',s:'Curso · Academy Xperts',c:'MERAVROS-1793637105-1591-14361'},
+ {b:'MikroTik MTCNA',s:'En preparación',n:1},
+ {b:'Fortinet NSE 4',s:'En preparación · FortiOS Administrator',n:1}
+];
+document.getElementById('clist').innerHTML=C.map(c=>`<div class="cert${c.n?' next':''}"><b>${c.b}</b><span>${c.s}</span>${c.c?`<code>${c.c}</code>`:''}</div>`).join('');
+
+const M={
+ inet:['Internet',['Salida a internet de toda la red a través del FortiGate.']],
+ forti:['FortiGate 80E',['Firewall principal y puerta de toda la red.','VPN IPsec IKEv2 para acceso remoto y túnel site-to-site.','Local-In Policies por geolocalización y copias automáticas de la configuración al NAS.']],
+ dns:['DNS filtrado',['NextDNS como DNS principal, con filtros de anuncios y amenazas.','Mullvad DNS como respaldo; el cambio se hace desde Network Manager.']],
+ vpn:['Acceso remoto',['VPN IPsec IKEv2 para FortiClient, Windows y Android nativo.','Todos los paneles se administran desde dentro de la VPN.']],
+ pve:['Clúster Proxmox VE',['3 nodos con Ceph, VMs Windows Server y Linux, y contenedores.','Aquí corren AuditCore y otros servicios propios.','Cada nodo se apaga solo y en orden si cae la luz (Monitor SAI).']],
+ nas:['NAS Synology',['Almacenamiento compartido y copias de seguridad automatizadas.','Servicios en Docker: el dashboard CISA, el backend de Monitor SAI y la web de SNS.','Servidor NUT del SAI, conectado por USB.']],
+ mk:['MikroTik',['Segunda LAN encapsulada y supervisada por el FortiGate.','Separa el tráfico que sale por Proton VPN del resto de la red.']],
+ sai:['SAI + Monitor SAI',['Conectado por USB al NAS, que hace de servidor NUT.','Si la batería baja del 50 %, apaga VMs, nodos y NAS en orden.','Avisa por WhatsApp, panel web y app Android.']],
+ proton:['Proton VPN',['La LAN del MikroTik sale a internet por otros países a través de Proton VPN.']],
+ svc:['Servicios propios',['ntfy self-hosted para notificaciones push de toda la infraestructura, y avisos críticos por WhatsApp (CallMeBot).','Home Assistant para la domótica de la casa.','Servidor RustDesk propio para soporte remoto.']]
+};
+const leg=document.getElementById('leg'),ns=document.querySelectorAll('.n');
+const show=k=>{const m=M[k];if(!m)return;ns.forEach(n=>n.classList.toggle('on',n.dataset.k===k));leg.innerHTML=`<h3>${m[0]}</h3><ul>${m[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>Pulsa otro equipo del mapa.</small>`};
+ns.forEach(n=>{n.addEventListener('click',()=>show(n.dataset.k));n.addEventListener('mouseenter',()=>show(n.dataset.k));n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){show(n.dataset.k);e.preventDefault()}})});
+show('forti');
+
+}
+</script>
+</body>
+</html>
