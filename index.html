@@ -74,7 +74,7 @@ nav a:hover{color:var(--mag)}
    <div><b>≈1.500</b><span>clientes AVL gestionados en Uruguay</span></div>
   </div>
  </div>
- <div class="mos"><a href="#proyectos"><img src="ac01_panel.jpg" alt="AuditCore"></a><a href="#proyectos"><img src="sai01_panel.jpg" alt="Monitor SAI"></a><a href="#proyectos"><img src="nm01_resumen.jpg" alt="Network Manager"></a><a href="#proyectos"><img src="cisa01_panel.jpg" alt="Dashboard CISA/CVE"></a></div>
+ <div class="mos"><a href="#proyectos"><img src="ac01_panel.jpg" alt="AuditCore"></a><a href="#proyectos"><img src="sai01_panel.jpg" alt="Monitor SAI"></a><a href="#proyectos"><img src="nm01_resumen.jpg" alt="Network Manager"></a><a href="#proyectos"><img src="cve01_panel_mapa.jpg" alt="Dashboard CISA/CVE"></a></div>
 </div></header>
 
 <style>
@@ -271,10 +271,10 @@ const P=[
   b:['Estado de routers y túneles VPN, y consumo por dispositivo en tiempo real.','Conexiones activas con origen, destino y país.','Control del DNS: cambio entre NextDNS, Quad9, Mullvad y DNS4EU, diagnóstico de latencia y detección de DNS no autorizados.','Alertas push por ntfy con MAC, fabricante y nombre del equipo, y documentación técnica en PDF generada automáticamente.'],
   s:['Python','nginx','PowerDNS','systemd','API FortiGate','API MikroTik'],
   g:[['nm01_resumen','Resumen general de la red'],['nm04_estado_red','Túneles VPN y consumo por dispositivo'],['nm05_conexiones','Conexiones en tiempo real'],['nm06_servidores_dns','Cambio de servidor DNS']]},
- {t:'Dashboard CISA/CVE',y:'2025',d:'Centraliza las vulnerabilidades publicadas para decidir qué parchear primero.',
-  b:['Cruza NVD, el catálogo CISA KEV de vulnerabilidades explotadas, la probabilidad EPSS y los avisos de FortiGuard.','Filtros por fabricante (Fortinet, Microsoft, MikroTik, Cisco, VMware, Proxmox), gravedad y periodo.','Explica cada vulnerabilidad en lenguaje claro y avisa de las nuevas desde la última visita.'],
-  s:['Python · FastAPI','Docker'],
-  g:[['cisa01_panel','Vulnerabilidades por fabricante y gravedad'],['cisa02_vulnerabilidades','Listado con KEV, EPSS y CVSS'],['cisa03_detalle','Detalle explicado en lenguaje claro']]},
+ {t:'Dashboard CISA/CVE',y:'2025',d:'Panel web propio que centraliza las vulnerabilidades publicadas para decidir qué parchear primero. Accesible de forma segura con dominio propio a través de Cloudflare (HTTPS).',
+  b:['Cruza NVD, CVE.org, el catálogo CISA KEV de vulnerabilidades explotadas y la probabilidad EPSS; busca novedades cada 5 minutos.','Mapa del mundo en tiempo real por país del fabricante y filtros con los logos de los fabricantes más conocidos (Fortinet, Microsoft, MikroTik, Cisco, VMware, Proxmox…).','Explica cada vulnerabilidad en lenguaje claro: desde dónde se ataca, dificultad, credenciales necesarias e interacción del usuario.','Traducción automática al español con un servidor LibreTranslate propio, sin límites ni servicios externos.','Inicio de sesión con roles (administrador y solo lectura) y gestión de usuarios.','Avisos al móvil por Home Assistant o WhatsApp con reglas por fabricante y gravedad, y app propia para Android que se actualiza sola.'],
+  s:['Python · FastAPI','SQLite','LibreTranslate','Ubuntu Server','Proxmox','Cloudflare'],
+  g:[['cve01_panel_mapa','Panel principal y mapa del mundo en tiempo real'],['cve02_filtros_fabricante','Buscador y filtros por fabricante, gravedad y periodo'],['cve03_fortinet','Vulnerabilidades de Fortinet con gravedad y probabilidad de ataque'],['cve06_detalle','Detalle en lenguaje claro y traducido al español'],['cve05_avisos','Avisos al móvil por fabricante y gravedad'],['cve04_usuarios','Usuarios con roles de administrador y solo lectura']]},
  {t:'Servidor RustDesk propio',y:'2026',d:'Escritorio remoto para dar soporte sin depender de servicios de terceros.',
   b:['Panel web de administración: equipos, usuarios, grupos, sesiones e historial.','Portal de descargas con instaladores preconfigurados para Windows (NSIS), Android, Mac y Linux.','App Android propia que mantiene el acceso remoto en televisores Android TV.'],
   s:['RustDesk','NSIS','Android'],
