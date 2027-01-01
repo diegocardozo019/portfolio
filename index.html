@@ -41,6 +41,8 @@ nav .w{display:flex;gap:22px;align-items:center;height:60px;overflow-x:auto;whit
 nav b{font-weight:800;margin-right:auto}
 nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
 nav a:hover{color:var(--mag)}
+nav .w>*{flex-shrink:0}
+@media(max-width:640px){nav b{display:none}nav .w{gap:2px 16px;justify-content:center;flex-wrap:wrap;height:auto;padding:6px 14px}nav a{font-size:14px;padding:6px 0}}
 </style>
 <nav><div class="w"><b>Diego Cardozo</b><a href="#homelab">Homelab</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#certificaciones">Certificaciones</a><a href="#contacto">Contacto</a></div></nav>
 
