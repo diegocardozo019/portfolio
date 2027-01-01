@@ -116,7 +116,7 @@ nav .w>*{flex-shrink:0}
    <g class="n" data-k="forti" tabindex="0"><rect x="300" y="118" width="160" height="54"/><text x="380" y="142" text-anchor="middle">FortiGate 80E</text><text class="s" x="380" y="161" text-anchor="middle">firewall · VPN</text></g>
    <g class="n" data-k="dns" tabindex="0"><rect x="40" y="118" width="170" height="54"/><text x="125" y="142" text-anchor="middle">DNS filtrado</text><text class="s" x="125" y="161" text-anchor="middle">NextDNS · Mullvad</text></g>
    <g class="n" data-k="vpn" tabindex="0"><rect x="550" y="118" width="170" height="54"/><text x="635" y="142" text-anchor="middle">Acceso remoto</text><text class="s" x="635" y="161" text-anchor="middle">IPsec IKEv2</text></g>
-   <g class="n" data-k="pve" tabindex="0"><rect x="60" y="292" width="210" height="70"/><text x="165" y="318" text-anchor="middle">Clúster Proxmox</text><text class="s" x="165" y="338" text-anchor="middle">3 nodos · Ceph</text><text class="s" x="165" y="354" text-anchor="middle">VMs y contenedores</text></g>
+   <g class="n" data-k="pve" tabindex="0"><rect x="60" y="292" width="210" height="70"/><text x="165" y="318" text-anchor="middle">Clúster Proxmox</text><text class="s" x="165" y="338" text-anchor="middle">3 nodos</text><text class="s" x="165" y="354" text-anchor="middle">VMs y contenedores</text></g>
    <g class="n" data-k="nas" tabindex="0"><rect x="300" y="292" width="160" height="70"/><text x="380" y="318" text-anchor="middle">NAS Synology</text><text class="s" x="380" y="338" text-anchor="middle">Docker · backups</text><text class="s" x="380" y="354" text-anchor="middle">web SNS</text></g>
    <g class="n" data-k="mk" tabindex="0"><rect x="520" y="292" width="160" height="70"/><text x="600" y="318" text-anchor="middle">MikroTik</text><text class="s" x="600" y="338" text-anchor="middle">LAN 2 encapsulada</text><text class="s" x="600" y="354" text-anchor="middle">supervisada por Forti</text></g>
    <g class="n" data-k="sai" tabindex="0"><rect x="300" y="408" width="160" height="54"/><text x="380" y="432" text-anchor="middle">SAI</text><text class="s" x="380" y="451" text-anchor="middle">Monitor SAI</text></g>
@@ -226,7 +226,7 @@ nav .w>*{flex-shrink:0}
  <p style="margin:14px 0 22px"><a class="btn o" href="https://www.credly.com/users/diegocardozo019/badges/credly" target="_blank" rel="noopener">Ver mis insignias verificadas en Credly</a></p>
  <div class="skills">
   <div><h3>Redes y seguridad</h3><p>FortiGate (políticas, VPN IPsec IKEv2, site-to-site, Local-In Policies), MikroTik RouterOS, SD-WAN, DNS filtrado, radioenlaces.</p></div>
-  <div><h3>Sistemas y virtualización</h3><p>Proxmox VE en clúster con Ceph, VMware, Windows Server, Synology DSM, Docker y NUT para SAI.</p></div>
+  <div><h3>Sistemas y virtualización</h3><p>Proxmox VE en clúster, VMware, Windows Server, Synology DSM, Docker y NUT para SAI.</p></div>
   <div><h3>Auditoría</h3><p>nmap, nuclei, OpenVAS/Greenbone, sslscan, nikto, OSINT, seguimiento de CVE con NVD, CISA KEV y EPSS.</p></div>
   <div><h3>Desarrollo con IA</h3><p>Python (FastAPI), PostgreSQL, Kotlin para Android y despliegue con Docker Compose. Todo construido con apoyo de IA.</p></div>
  </div>
@@ -318,7 +318,7 @@ const M={
  forti:['FortiGate 80E',['Firewall principal y puerta de toda la red.','VPN IPsec IKEv2 para acceso remoto y túnel site-to-site.','Local-In Policies por geolocalización y copias automáticas de la configuración al NAS.']],
  dns:['DNS filtrado',['NextDNS como DNS principal, con filtros de anuncios y amenazas.','Mullvad DNS como respaldo; el cambio se hace desde Network Manager.']],
  vpn:['Acceso remoto',['VPN IPsec IKEv2 para FortiClient, Windows y Android nativo.','Todos los paneles se administran desde dentro de la VPN.']],
- pve:['Clúster Proxmox VE',['3 nodos con Ceph, VMs Windows Server y Linux, y contenedores.','Aquí corren AuditCore y otros servicios propios.','Cada nodo se apaga solo y en orden si cae la luz (Monitor SAI).']],
+ pve:['Clúster Proxmox VE',['3 nodos con VMs Windows Server y Linux, y contenedores.','Aquí corren AuditCore y otros servicios propios.','Cada nodo se apaga solo y en orden si cae la luz (Monitor SAI).']],
  nas:['NAS Synology',['Almacenamiento compartido y copias de seguridad automatizadas.','Servicios en Docker: el dashboard CISA, el backend de Monitor SAI y la web de SNS.','Servidor NUT del SAI, conectado por USB.']],
  mk:['MikroTik',['Segunda LAN encapsulada y supervisada por el FortiGate.','Separa el tráfico que sale por Proton VPN del resto de la red.']],
  sai:['SAI + Monitor SAI',['Conectado por USB al NAS, que hace de servidor NUT.','Si la batería baja del 50 %, apaga VMs, nodos y NAS en orden.','Avisa por WhatsApp, panel web y app Android.']],
